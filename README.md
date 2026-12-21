@@ -2,7 +2,7 @@
 
 - **WordPress:** http://localhost (porta 80)
 - **phpMyAdmin:** http://localhost:8081 (porta 8081)
-- **wp-admin:** utilizador `admin_local` (password definida na instalação)
+- **wp-admin:** utilizador `admin_local` / `sVn#RFBJ#Y@rUJU3pZ`
 - **MySQL:** `root` / `antonio2` (ver `.env`)
 
 ## Como executar
